@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This selector changes the button's background.
+- state_checked="true": Use the brown accent color.
+- Default: Be transparent.
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true" android:color="@color/colorAccent" />
+    <item android:color="@android:color/transparent" />
+</selector>

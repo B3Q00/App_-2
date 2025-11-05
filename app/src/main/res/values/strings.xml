@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="onboarding_title">Fall in Love With\nCoffee in Blissful\nDelight!</string>
+    <string name="onboarding_subtitle">Welcome to our cozy coffee corner, where every cup is a delightful for you.</string>
+    <string name="get_started">Get Started</string>
+    <string name="onboarding_image_description">An image of a coffee cup.</string>
+</resources>

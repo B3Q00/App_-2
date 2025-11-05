@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This selector changes the button's text color.
+- state_checked="true": Use white text.
+- Default: Use the brown accent color.
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true" android:color="@android:color/white" />
+    <item android:color="@color/colorAccent" />
+</selector>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="colorAccent">#C67C4E</color>
+
+    <!-- Colors for the Choice Chips -->
+    <color name="chip_background_color">#FFF</color>
+    <color name="chip_text_color">#333</color>
+    <color name="chip_stroke_color">#DDD</color>
+
+    <!-- Colors for the Filled Choice Chips (Deliver/Pick Up) -->
+    <color name="chip_background_color_filled">#C67C4E</color>
+    <color name="chip_text_color_filled">#FFFFFF</color>
+</resources>
